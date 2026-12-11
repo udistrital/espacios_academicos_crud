@@ -33,6 +33,9 @@ export class Espacio_academico extends Document {
   @Prop({ required: true })
   enfoque_id: number; //pk sql
 
+  @Prop({ required: true })
+  modalidad_id: number; //pk sql
+
   @Prop({ type: Object })
   espacios_requeridos;
 
