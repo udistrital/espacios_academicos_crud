@@ -34,6 +34,9 @@ export class Espacio_academicoDto {
   readonly enfoque_id: number; //pk sql
 
   @ApiProperty()
+  readonly modalidad_id: number; //pk sql
+
+  @ApiProperty()
   readonly espacios_requeridos: Object;
 
   @ApiProperty()
