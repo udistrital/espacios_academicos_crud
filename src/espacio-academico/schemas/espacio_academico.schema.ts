@@ -15,6 +15,12 @@ export class Espacio_academico extends Document {
   @Prop({ required: true })
   plan_estudio_id: string;
 
+  @Prop({ required: false })
+  prefijo_plan: string;
+
+  @Prop({ required: false })
+  consecutivo: number;
+
   @Prop({ required: true })
   proyecto_academico_id: number;
 

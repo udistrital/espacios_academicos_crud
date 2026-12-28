@@ -6,16 +6,19 @@ export class Espacio_academicoDto {
   @ApiProperty()
   readonly nombre: string;
 
-  @ApiProperty()
-  readonly codigo_abreviacion: string;
+  @ApiProperty({ required: false })
+  readonly codigo?: string;
 
-  @ApiProperty()
-  readonly codigo: string;
-
-  @ApiProperty()
+  @ApiProperty({ required: true })
   readonly plan_estudio_id: string;
 
-  @ApiProperty()
+  @ApiProperty({ required: false })
+  readonly prefijo_plan?: string;
+
+  @ApiProperty({ required: false })
+  readonly consecutivo?: number;
+
+  @ApiProperty({ required: true })
   readonly proyecto_academico_id: number; //pk sql
 
   @ApiProperty()
@@ -54,8 +57,8 @@ export class Espacio_academicoDto {
   @ApiProperty()
   readonly grupo_estudio_id: string;
 
-  @ApiProperty()
-  readonly espacio_academico_padre: string;
+  @ApiProperty({ required: false })
+  readonly espacio_academico_padre?: string;
 
   @ApiProperty()
   readonly soporte_documental: Object;
