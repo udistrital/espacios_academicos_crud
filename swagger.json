@@ -761,6 +761,9 @@
                     "enfoque_id": {
                         "type": "number"
                     },
+                    "modalidad_id": {
+                        "type": "number"
+                    },
                     "espacios_requeridos": {
                         "type": "object"
                     },
@@ -826,6 +829,7 @@
                     "tipo_espacio_id",
                     "clasificacion_espacio_id",
                     "enfoque_id",
+                    "modalidad_id",
                     "espacios_requeridos",
                     "grupo",
                     "inscritos",

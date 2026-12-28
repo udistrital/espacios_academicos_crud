@@ -15,6 +15,12 @@ export class Espacio_academico extends Document {
   @Prop({ required: true })
   plan_estudio_id: string;
 
+  @Prop({ required: false })
+  prefijo_plan: string;
+
+  @Prop({ required: false })
+  consecutivo: number;
+
   @Prop({ required: true })
   proyecto_academico_id: number;
 
@@ -32,6 +38,9 @@ export class Espacio_academico extends Document {
 
   @Prop({ required: true })
   enfoque_id: number; //pk sql
+
+  @Prop({ required: true })
+  modalidad_id: number; //pk sql
 
   @Prop({ type: Object })
   espacios_requeridos;
